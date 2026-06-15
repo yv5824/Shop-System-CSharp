@@ -1,0 +1,43 @@
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\bin\UI.exe
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\bin\UI.deps.json
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\bin\UI.runtimeconfig.json
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\bin\UI.dll
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\bin\UI.pdb
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.csproj.AssemblyReference.cache
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.cashier.resources
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.Customer.resources
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.MainMenu.resources
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.manager.resources
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.Order.resources
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.Prodect.resources
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.SaleForm.resources
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.csproj.GenerateResource.cache
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.GeneratedMSBuildEditorConfig.editorconfig
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.AssemblyInfoInputs.cache
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.AssemblyInfo.cs
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.csproj.CoreCompileInputs.cache
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.csproj.Up2Date
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.dll
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\refint\UI.dll
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.pdb
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.genruntimeconfig.cache
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\ref\UI.dll
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\bin\UI.exe
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\bin\UI.dll
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\WinFormsApp1\obj\Debug\UI.csproj.AssemblyReference.cache
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\WinFormsApp1\obj\Debug\UI.cashier.resources
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\WinFormsApp1\obj\Debug\UI.Customer.resources
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\WinFormsApp1\obj\Debug\UI.MainMenu.resources
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\WinFormsApp1\obj\Debug\UI.manager.resources
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\WinFormsApp1\obj\Debug\UI.Order.resources
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\WinFormsApp1\obj\Debug\UI.Prodect.resources
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\WinFormsApp1\obj\Debug\UI.SaleForm.resources
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\WinFormsApp1\obj\Debug\UI.csproj.GenerateResource.cache
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\WinFormsApp1\obj\Debug\UI.GeneratedMSBuildEditorConfig.editorconfig
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\WinFormsApp1\obj\Debug\UI.AssemblyInfoInputs.cache
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\WinFormsApp1\obj\Debug\UI.AssemblyInfo.cs
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\WinFormsApp1\obj\Debug\UI.csproj.CoreCompileInputs.cache
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\WinFormsApp1\obj\Debug\UI.csproj.Up2Date
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\WinFormsApp1\obj\Debug\UI.dll
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\WinFormsApp1\obj\Debug\refint\UI.dll
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\WinFormsApp1\obj\Debug\UI.pdb

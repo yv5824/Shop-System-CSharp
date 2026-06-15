@@ -1,0 +1,16 @@
+C:\Users\USER\Downloads\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net8.0-windows\DalApi\dal-config.xml
+C:\Users\USER\Downloads\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net8.0-windows\Tools.deps.json
+C:\Users\USER\Downloads\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net8.0-windows\Tools.dll
+C:\Users\USER\Downloads\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net8.0-windows\Tools.pdb
+C:\Users\USER\Downloads\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net8.0-windows\DalFacade.dll
+C:\Users\USER\Downloads\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net8.0-windows\DalFacade.pdb
+C:\Users\USER\Downloads\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net8.0-windows\Tools.csproj.AssemblyReference.cache
+C:\Users\USER\Downloads\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net8.0-windows\Tools.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Downloads\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net8.0-windows\Tools.AssemblyInfoInputs.cache
+C:\Users\USER\Downloads\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net8.0-windows\Tools.AssemblyInfo.cs
+C:\Users\USER\Downloads\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net8.0-windows\Tools.csproj.CoreCompileInputs.cache
+C:\Users\USER\Downloads\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net8.0-windows\Tools.csproj.Up2Date
+C:\Users\USER\Downloads\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net8.0-windows\Tools.dll
+C:\Users\USER\Downloads\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net8.0-windows\refint\Tools.dll
+C:\Users\USER\Downloads\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net8.0-windows\Tools.pdb
+C:\Users\USER\Downloads\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net8.0-windows\ref\Tools.dll

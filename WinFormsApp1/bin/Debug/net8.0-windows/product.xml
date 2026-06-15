@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfProduct xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Product>
+    <Barcode>0</Barcode>
+    <Name>טאכ</Name>
+    <Category>Hotdrinks</Category>
+    <Price>5</Price>
+    <InStock>10</InStock>
+  </Product>
+</ArrayOfProduct>

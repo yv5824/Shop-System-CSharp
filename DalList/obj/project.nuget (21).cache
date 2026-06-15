@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "dgSpecHash": "FxzoHOaZRkA=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\USER\\Downloads\\jm_tl42plQ2PkWIdRb\\jm_upoegcxV7Uux8-U\\הפרוקיט כולל שלב 10\\הפרויקט שלנו\\גמור כולל 9\\פרויקט כולל שלב9\\DotNet2026_4780_0029\\DalList\\DalList.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\USER\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.36\\microsoft.windowsdesktop.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\USER\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.36\\microsoft.netcore.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\USER\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.36\\microsoft.aspnetcore.app.ref.6.0.36.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1201",
+      "level": "Error",
+      "message": "Project Tools is not compatible with net6.0 (.NETCoreApp,Version=v6.0). Project Tools supports: net8.0-windows7.0 (.NETCoreApp,Version=v8.0)",
+      "projectPath": "C:\\Users\\USER\\Downloads\\jm_tl42plQ2PkWIdRb\\jm_upoegcxV7Uux8-U\\הפרוקיט כולל שלב 10\\הפרויקט שלנו\\גמור כולל 9\\פרויקט כולל שלב9\\DotNet2026_4780_0029\\DalList\\DalList.csproj",
+      "filePath": "C:\\Users\\USER\\Downloads\\jm_tl42plQ2PkWIdRb\\jm_upoegcxV7Uux8-U\\הפרוקיט כולל שלב 10\\הפרויקט שלנו\\גמור כולל 9\\פרויקט כולל שלב9\\DotNet2026_4780_0029\\DalList\\DalList.csproj",
+      "libraryId": "Tools",
+      "targetGraphs": [
+        "net6.0"
+      ]
+    }
+  ]
+}

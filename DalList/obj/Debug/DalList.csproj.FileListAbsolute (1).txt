@@ -1,0 +1,13 @@
+C:\Users\שני\Downloads\jm_bhOJq4XBq0WjYbA\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\bin\DalList.deps.json
+C:\Users\שני\Downloads\jm_bhOJq4XBq0WjYbA\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\bin\DalList.dll
+C:\Users\שני\Downloads\jm_bhOJq4XBq0WjYbA\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\bin\DalList.pdb
+C:\Users\שני\Downloads\jm_bhOJq4XBq0WjYbA\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\DalList\obj\Debug\DalList.csproj.AssemblyReference.cache
+C:\Users\שני\Downloads\jm_bhOJq4XBq0WjYbA\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\DalList\obj\Debug\DalList.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\שני\Downloads\jm_bhOJq4XBq0WjYbA\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\DalList\obj\Debug\DalList.AssemblyInfoInputs.cache
+C:\Users\שני\Downloads\jm_bhOJq4XBq0WjYbA\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\DalList\obj\Debug\DalList.AssemblyInfo.cs
+C:\Users\שני\Downloads\jm_bhOJq4XBq0WjYbA\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\DalList\obj\Debug\DalList.csproj.CoreCompileInputs.cache
+C:\Users\שני\Downloads\jm_bhOJq4XBq0WjYbA\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\DalList\obj\Debug\DalList.csproj.Up2Date
+C:\Users\שני\Downloads\jm_bhOJq4XBq0WjYbA\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\DalList\obj\Debug\DalList.dll
+C:\Users\שני\Downloads\jm_bhOJq4XBq0WjYbA\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\DalList\obj\Debug\refint\DalList.dll
+C:\Users\שני\Downloads\jm_bhOJq4XBq0WjYbA\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\DalList\obj\Debug\DalList.pdb
+C:\Users\שני\Downloads\jm_bhOJq4XBq0WjYbA\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\DalList\obj\Debug\ref\DalList.dll

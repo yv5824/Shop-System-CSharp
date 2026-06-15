@@ -1,0 +1,5 @@
+C:\Users\שני\Downloads\שני דרבקין ואלישבע בירינצויג\DotNet2026_4780_0029\DalList\obj\Debug\net6.0\DalList.csproj.AssemblyReference.cache
+C:\Users\שני\Downloads\שני דרבקין ואלישבע בירינצויג\DotNet2026_4780_0029\DalList\obj\Debug\net6.0\DalList.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\שני\Downloads\שני דרבקין ואלישבע בירינצויג\DotNet2026_4780_0029\DalList\obj\Debug\net6.0\DalList.AssemblyInfoInputs.cache
+C:\Users\שני\Downloads\שני דרבקין ואלישבע בירינצויג\DotNet2026_4780_0029\DalList\obj\Debug\net6.0\DalList.AssemblyInfo.cs
+C:\Users\שני\Downloads\שני דרבקין ואלישבע בירינצויג\DotNet2026_4780_0029\DalList\obj\Debug\net6.0\DalList.csproj.CoreCompileInputs.cache

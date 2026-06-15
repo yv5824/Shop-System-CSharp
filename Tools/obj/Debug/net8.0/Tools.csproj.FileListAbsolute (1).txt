@@ -1,0 +1,11 @@
+F:\שני דרבקין ואלישבע בירינצויג\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\Tools\bin\Debug\net8.0\Tools.deps.json
+F:\שני דרבקין ואלישבע בירינצויג\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\Tools\bin\Debug\net8.0\Tools.dll
+F:\שני דרבקין ואלישבע בירינצויג\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\Tools\bin\Debug\net8.0\Tools.pdb
+F:\שני דרבקין ואלישבע בירינצויג\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\Tools\obj\Debug\net8.0\Tools.GeneratedMSBuildEditorConfig.editorconfig
+F:\שני דרבקין ואלישבע בירינצויג\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\Tools\obj\Debug\net8.0\Tools.AssemblyInfoInputs.cache
+F:\שני דרבקין ואלישבע בירינצויג\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\Tools\obj\Debug\net8.0\Tools.AssemblyInfo.cs
+F:\שני דרבקין ואלישבע בירינצויג\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\Tools\obj\Debug\net8.0\Tools.csproj.CoreCompileInputs.cache
+F:\שני דרבקין ואלישבע בירינצויג\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\Tools\obj\Debug\net8.0\Tools.dll
+F:\שני דרבקין ואלישבע בירינצויג\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\Tools\obj\Debug\net8.0\refint\Tools.dll
+F:\שני דרבקין ואלישבע בירינצויג\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\Tools\obj\Debug\net8.0\Tools.pdb
+F:\שני דרבקין ואלישבע בירינצויג\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\Tools\obj\Debug\net8.0\ref\Tools.dll

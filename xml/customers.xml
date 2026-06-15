@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfCustomer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Customer>
+    <id>521</id>
+    <name>Michal Levi</name>
+    <adrees />
+    <phone />
+  </Customer>
+  <Customer>
+    <id>9562</id>
+    <name>Thila Caz</name>
+    <adrees />
+    <phone />
+  </Customer>
+  <Customer>
+    <id>50</id>
+    <name>Yonatan Yahakobov</name>
+    <adrees />
+    <phone />
+  </Customer>
+  <Customer>
+    <id>630</id>
+    <name>Hevyatar Lavi</name>
+    <adrees />
+    <phone />
+  </Customer>
+  <Customer>
+    <id>123</id>
+    <name>ball</name>
+    <adrees />
+    <phone />
+  </Customer>
+  <Customer>
+    <id>123456</id>
+    <name>sari</name>
+    <adrees />
+    <phone />
+  </Customer>
+  <Customer>
+    <id>329147201</id>
+    <name>Noa</name>
+    <adrees />
+    <phone />
+  </Customer>
+  <Customer>
+    <id>20</id>
+    <name>J</name>
+    <adrees>A</adrees>
+    <phone>0000000</phone>
+  </Customer>
+</ArrayOfCustomer>

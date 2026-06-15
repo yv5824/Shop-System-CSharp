@@ -1,0 +1,32 @@
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\bin\BlTest.exe
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\bin\BlTest.deps.json
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\bin\BlTest.runtimeconfig.json
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\bin\BlTest.dll
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\bin\BlTest.pdb
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\BlTest\obj\Debug\BlTest.csproj.AssemblyReference.cache
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\BlTest\obj\Debug\BlTest.GeneratedMSBuildEditorConfig.editorconfig
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\BlTest\obj\Debug\BlTest.AssemblyInfoInputs.cache
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\BlTest\obj\Debug\BlTest.AssemblyInfo.cs
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\BlTest\obj\Debug\BlTest.csproj.CoreCompileInputs.cache
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\BlTest\obj\Debug\BlTest.csproj.Up2Date
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\BlTest\obj\Debug\BlTest.dll
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\BlTest\obj\Debug\refint\BlTest.dll
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\BlTest\obj\Debug\BlTest.pdb
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\BlTest\obj\Debug\BlTest.genruntimeconfig.cache
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\BlTest\obj\Debug\ref\BlTest.dll
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\bin\BlTest.exe
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\bin\BlTest.deps.json
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\bin\BlTest.runtimeconfig.json
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\bin\BlTest.dll
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\bin\BlTest.pdb
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\BlTest\obj\Debug\BlTest.csproj.AssemblyReference.cache
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\BlTest\obj\Debug\BlTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\BlTest\obj\Debug\BlTest.AssemblyInfoInputs.cache
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\BlTest\obj\Debug\BlTest.AssemblyInfo.cs
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\BlTest\obj\Debug\BlTest.csproj.CoreCompileInputs.cache
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\BlTest\obj\Debug\BlTest.csproj.Up2Date
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\BlTest\obj\Debug\BlTest.dll
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\BlTest\obj\Debug\refint\BlTest.dll
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\BlTest\obj\Debug\BlTest.pdb
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\BlTest\obj\Debug\BlTest.genruntimeconfig.cache
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\BlTest\obj\Debug\ref\BlTest.dll

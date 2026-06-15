@@ -1,0 +1,112 @@
+C:\Users\USER\Desktop\מסלול\מתקדם-C#\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.csproj.AssemblyReference.cache
+C:\Users\USER\Desktop\מסלול\מתקדם-C#\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\מסלול\מתקדם-C#\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\מסלול\מתקדם-C#\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.AssemblyInfo.cs
+C:\Users\USER\Desktop\מסלול\מתקדם-C#\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.csproj.CoreCompileInputs.cache
+F:\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\Customer.xml
+F:\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\dal-config.xml
+F:\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\Product.xml
+F:\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\Sale.xml
+F:\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\CustomerImplementation.cs
+F:\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DalXml.deps.json
+F:\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DalXml.dll
+F:\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DalXml.pdb
+F:\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DalFacade.dll
+F:\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DalFacade.pdb
+F:\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.csproj.AssemblyReference.cache
+F:\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.GeneratedMSBuildEditorConfig.editorconfig
+F:\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.AssemblyInfoInputs.cache
+F:\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.AssemblyInfo.cs
+F:\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.csproj.CoreCompileInputs.cache
+F:\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.csproj.Up2Date
+F:\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.dll
+F:\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\refint\DalXml.dll
+F:\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.pdb
+F:\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\ref\DalXml.dll
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\Customer.xml
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\dal-config.xml
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\Product.xml
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\Sale.xml
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DalFacade.dll
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DalFacade.pdb
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.csproj.AssemblyReference.cache
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.AssemblyInfoInputs.cache
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.AssemblyInfo.cs
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.csproj.CoreCompileInputs.cache
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.csproj.Up2Date
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.dll
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\refint\DalXml.dll
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.pdb
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\Customer.xml
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\dal-config.xml
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\Product.xml
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\Sale.xml
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DalXml.deps.json
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DalXml.dll
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DalXml.pdb
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DalFacade.dll
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DalFacade.pdb
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.csproj.AssemblyReference.cache
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.GeneratedMSBuildEditorConfig.editorconfig
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.AssemblyInfoInputs.cache
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.AssemblyInfo.cs
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.csproj.CoreCompileInputs.cache
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.csproj.Up2Date
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.dll
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\refint\DalXml.dll
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.pdb
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\ref\DalXml.dll
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DO\Customer.cs
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DO\Product.cs
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DO\Sale.cs
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DalApi\dal-config.xml
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\Customer.xml
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\dal-config.xml
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\Sale.xml
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DalXml.deps.json
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DalXml.dll
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DalXml.pdb
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DalFacade.dll
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DalFacade.pdb
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.csproj.AssemblyReference.cache
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.AssemblyInfoInputs.cache
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.AssemblyInfo.cs
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.csproj.CoreCompileInputs.cache
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.csproj.Up2Date
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.dll
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\refint\DalXml.dll
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.pdb
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\ref\DalXml.dll
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DO\Sale.cs
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DalXml.deps.json
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DalXml.dll
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DalXml.pdb
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DalFacade.dll
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DalFacade.pdb
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.csproj.AssemblyReference.cache
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.AssemblyInfoInputs.cache
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.AssemblyInfo.cs
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.csproj.CoreCompileInputs.cache
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.csproj.Up2Date
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.dll
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\refint\DalXml.dll
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.pdb
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\ref\DalXml.dll
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DalXml.deps.json
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DalXml.dll
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DalXml.pdb
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DalFacade.dll
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\bin\Debug\net8.0\DalFacade.pdb
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.csproj.AssemblyReference.cache
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.AssemblyInfoInputs.cache
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.AssemblyInfo.cs
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.csproj.CoreCompileInputs.cache
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.csproj.Up2Date
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.dll
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\refint\DalXml.dll
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\DalXml.pdb
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\net8.0\ref\DalXml.dll

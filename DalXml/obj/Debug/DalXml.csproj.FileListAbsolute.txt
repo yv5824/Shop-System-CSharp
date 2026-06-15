@@ -1,0 +1,21 @@
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\bin\DalXml.deps.json
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\bin\DalXml.dll
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\bin\DalXml.pdb
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\DalXml.csproj.AssemblyReference.cache
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\DalXml.GeneratedMSBuildEditorConfig.editorconfig
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\DalXml.AssemblyInfoInputs.cache
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\DalXml.AssemblyInfo.cs
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\DalXml.csproj.CoreCompileInputs.cache
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\DalXml.csproj.Up2Date
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\DalXml.dll
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\refint\DalXml.dll
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\DalXml.pdb
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalXml\obj\Debug\ref\DalXml.dll
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\DalXml\obj\Debug\DalXml.csproj.AssemblyReference.cache
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\DalXml\obj\Debug\DalXml.GeneratedMSBuildEditorConfig.editorconfig
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\DalXml\obj\Debug\DalXml.AssemblyInfoInputs.cache
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\DalXml\obj\Debug\DalXml.AssemblyInfo.cs
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\DalXml\obj\Debug\DalXml.csproj.CoreCompileInputs.cache
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\DalXml\obj\Debug\DalXml.dll
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\DalXml\obj\Debug\refint\DalXml.dll
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\DalXml\obj\Debug\DalXml.pdb

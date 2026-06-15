@@ -1,0 +1,15 @@
+C:\shani\יד\c# פרויקט\DotNet2026_4780_0029\DalList\bin\Debug\net8.0\DalList.deps.json
+C:\shani\יד\c# פרויקט\DotNet2026_4780_0029\DalList\bin\Debug\net8.0\DalList.dll
+C:\shani\יד\c# פרויקט\DotNet2026_4780_0029\DalList\bin\Debug\net8.0\DalList.pdb
+C:\shani\יד\c# פרויקט\DotNet2026_4780_0029\DalList\bin\Debug\net8.0\DalFacade.dll
+C:\shani\יד\c# פרויקט\DotNet2026_4780_0029\DalList\bin\Debug\net8.0\DalFacade.pdb
+C:\shani\יד\c# פרויקט\DotNet2026_4780_0029\DalList\obj\Debug\net8.0\DalList.csproj.AssemblyReference.cache
+C:\shani\יד\c# פרויקט\DotNet2026_4780_0029\DalList\obj\Debug\net8.0\DalList.GeneratedMSBuildEditorConfig.editorconfig
+C:\shani\יד\c# פרויקט\DotNet2026_4780_0029\DalList\obj\Debug\net8.0\DalList.AssemblyInfoInputs.cache
+C:\shani\יד\c# פרויקט\DotNet2026_4780_0029\DalList\obj\Debug\net8.0\DalList.AssemblyInfo.cs
+C:\shani\יד\c# פרויקט\DotNet2026_4780_0029\DalList\obj\Debug\net8.0\DalList.csproj.CoreCompileInputs.cache
+C:\shani\יד\c# פרויקט\DotNet2026_4780_0029\DalList\obj\Debug\net8.0\DalList.csproj.Up2Date
+C:\shani\יד\c# פרויקט\DotNet2026_4780_0029\DalList\obj\Debug\net8.0\DalList.dll
+C:\shani\יד\c# פרויקט\DotNet2026_4780_0029\DalList\obj\Debug\net8.0\refint\DalList.dll
+C:\shani\יד\c# פרויקט\DotNet2026_4780_0029\DalList\obj\Debug\net8.0\DalList.pdb
+C:\shani\יד\c# פרויקט\DotNet2026_4780_0029\DalList\obj\Debug\net8.0\ref\DalList.dll

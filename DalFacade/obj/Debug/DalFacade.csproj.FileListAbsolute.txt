@@ -1,0 +1,24 @@
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\bin\DalApi\dal-config.xml
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\bin\DalFacade.deps.json
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\bin\DalFacade.dll
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\bin\DalFacade.pdb
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalFacade\obj\Debug\DalFacade.GeneratedMSBuildEditorConfig.editorconfig
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalFacade\obj\Debug\DalFacade.AssemblyInfoInputs.cache
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalFacade\obj\Debug\DalFacade.AssemblyInfo.cs
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalFacade\obj\Debug\DalFacade.csproj.CoreCompileInputs.cache
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalFacade\obj\Debug\DalFacade.dll
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalFacade\obj\Debug\refint\DalFacade.dll
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalFacade\obj\Debug\DalFacade.pdb
+M:\jm_gzZie4qOnE-L1w8\jm__yyhTXdT00KLc-g\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\DalFacade\obj\Debug\ref\DalFacade.dll
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\bin\DalApi\dal-config.xml
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\bin\DalFacade.deps.json
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\bin\DalFacade.dll
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\bin\DalFacade.pdb
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\DalFacade\obj\Debug\DalFacade.GeneratedMSBuildEditorConfig.editorconfig
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\DalFacade\obj\Debug\DalFacade.AssemblyInfoInputs.cache
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\DalFacade\obj\Debug\DalFacade.AssemblyInfo.cs
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\DalFacade\obj\Debug\DalFacade.csproj.CoreCompileInputs.cache
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\DalFacade\obj\Debug\DalFacade.dll
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\DalFacade\obj\Debug\refint\DalFacade.dll
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\DalFacade\obj\Debug\DalFacade.pdb
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\גמור !!!\CSharp-3Layer-Model\DalFacade\obj\Debug\ref\DalFacade.dll

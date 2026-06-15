@@ -1,0 +1,4 @@
+04/05/2026 12:25:43	SaleImplementation.GetMeth:	טעינת רשימת מבצעים
+04/05/2026 12:25:43	SaleImplementation.GetMeth:	הוחזרו 0 מבצעים
+04/05/2026 12:28:51	SaleImplementation.GetMeth:	טעינת רשימת מבצעים
+04/05/2026 12:28:51	SaleImplementation.GetMeth:	הוחזרו 0 מבצעים

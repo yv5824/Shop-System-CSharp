@@ -1,0 +1,13 @@
+C:\Users\שני\Downloads\שני דרבקין ואלישבע בירינצויג\DotNet2026_4780_0029\DalFacade\bin\Debug\net6.0\DalFacade.deps.json
+C:\Users\שני\Downloads\שני דרבקין ואלישבע בירינצויג\DotNet2026_4780_0029\DalFacade\bin\Debug\net6.0\DalFacade.dll
+C:\Users\שני\Downloads\שני דרבקין ואלישבע בירינצויג\DotNet2026_4780_0029\DalFacade\bin\Debug\net6.0\DalFacade.pdb
+C:\Users\שני\Downloads\שני דרבקין ואלישבע בירינצויג\DotNet2026_4780_0029\DalFacade\obj\Debug\net6.0\DalFacade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\שני\Downloads\שני דרבקין ואלישבע בירינצויג\DotNet2026_4780_0029\DalFacade\obj\Debug\net6.0\DalFacade.AssemblyInfoInputs.cache
+C:\Users\שני\Downloads\שני דרבקין ואלישבע בירינצויג\DotNet2026_4780_0029\DalFacade\obj\Debug\net6.0\DalFacade.AssemblyInfo.cs
+C:\Users\שני\Downloads\שני דרבקין ואלישבע בירינצויג\DotNet2026_4780_0029\DalFacade\obj\Debug\net6.0\DalFacade.csproj.CoreCompileInputs.cache
+C:\Users\שני\Downloads\שני דרבקין ואלישבע בירינצויג\DotNet2026_4780_0029\DalFacade\obj\Debug\net6.0\DalFacade.dll
+C:\Users\שני\Downloads\שני דרבקין ואלישבע בירינצויג\DotNet2026_4780_0029\DalFacade\obj\Debug\net6.0\refint\DalFacade.dll
+C:\Users\שני\Downloads\שני דרבקין ואלישבע בירינצויג\DotNet2026_4780_0029\DalFacade\obj\Debug\net6.0\DalFacade.pdb
+C:\Users\שני\Downloads\שני דרבקין ואלישבע בירינצויג\DotNet2026_4780_0029\DalFacade\obj\Debug\net6.0\ref\DalFacade.dll
+C:\Users\USER\Downloads\DotNet2026_4780_0029\DalFacade\obj\Debug\net6.0\DalFacade.dll
+E:\הפרויקט כולל EXCEPTIONS\DotNet2026_4780_0029\DalFacade\obj\Debug\net6.0\DalFacade.dll

@@ -1,0 +1,63 @@
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.csproj.AssemblyReference.cache
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.cashier.resources
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.manager.resources
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.csproj.GenerateResource.cache
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.AssemblyInfoInputs.cache
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.AssemblyInfo.cs
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.csproj.CoreCompileInputs.cache
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.csproj.AssemblyReference.cache
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.Cashier.resources
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.manager.resources
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.csproj.GenerateResource.cache
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.GeneratedMSBuildEditorConfig.editorconfig
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.AssemblyInfoInputs.cache
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.AssemblyInfo.cs
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.csproj.CoreCompileInputs.cache
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.csproj.AssemblyReference.cache
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.Cashier.resources
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.manager.resources
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.csproj.GenerateResource.cache
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.AssemblyInfoInputs.cache
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.AssemblyInfo.cs
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.csproj.CoreCompileInputs.cache
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\bin\UI.exe
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\bin\UI.dll
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\bin\UI.pdb
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.csproj.AssemblyReference.cache
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.cashier.resources
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.Customer.resources
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.manager.resources
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.Order.resources
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.Prodect.resources
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.Sale.resources
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.csproj.GenerateResource.cache
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.AssemblyInfoInputs.cache
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.AssemblyInfo.cs
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.csproj.CoreCompileInputs.cache
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.csproj.AssemblyReference.cache
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\bin\UI.exe
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\bin\UI.deps.json
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\bin\UI.runtimeconfig.json
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\bin\UI.dll
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\bin\UI.pdb
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.cashier.resources
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.Customer.resources
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.manager.resources
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.Order.resources
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.Prodect.resources
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.Sale (9).resources
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.Sale.resources
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.csproj.GenerateResource.cache
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.AssemblyInfoInputs.cache
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.AssemblyInfo.cs
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.csproj.CoreCompileInputs.cache
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.csproj.Up2Date
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.dll
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\refint\UI.dll
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.pdb
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\UI.genruntimeconfig.cache
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\WinFormsApp1\obj\Debug\ref\UI.dll

@@ -1,0 +1,5 @@
+E:\הפרויקט כולל EXCEPTIONS\DotNet2026_4780_0029\DalList\obj\Debug\net6.0\DalList.csproj.AssemblyReference.cache
+E:\הפרויקט כולל EXCEPTIONS\DotNet2026_4780_0029\DalList\obj\Debug\net6.0\DalList.GeneratedMSBuildEditorConfig.editorconfig
+E:\הפרויקט כולל EXCEPTIONS\DotNet2026_4780_0029\DalList\obj\Debug\net6.0\DalList.AssemblyInfoInputs.cache
+E:\הפרויקט כולל EXCEPTIONS\DotNet2026_4780_0029\DalList\obj\Debug\net6.0\DalList.AssemblyInfo.cs
+E:\הפרויקט כולל EXCEPTIONS\DotNet2026_4780_0029\DalList\obj\Debug\net6.0\DalList.csproj.CoreCompileInputs.cache

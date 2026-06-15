@@ -1,0 +1,11 @@
+C:\shani\יד\c# פרויקט\DotNet2026_4780_0029\DalFacade\bin\Debug\net8.0\DalFacade.deps.json
+C:\shani\יד\c# פרויקט\DotNet2026_4780_0029\DalFacade\bin\Debug\net8.0\DalFacade.dll
+C:\shani\יד\c# פרויקט\DotNet2026_4780_0029\DalFacade\bin\Debug\net8.0\DalFacade.pdb
+C:\shani\יד\c# פרויקט\DotNet2026_4780_0029\DalFacade\obj\Debug\net8.0\DalFacade.GeneratedMSBuildEditorConfig.editorconfig
+C:\shani\יד\c# פרויקט\DotNet2026_4780_0029\DalFacade\obj\Debug\net8.0\DalFacade.AssemblyInfoInputs.cache
+C:\shani\יד\c# פרויקט\DotNet2026_4780_0029\DalFacade\obj\Debug\net8.0\DalFacade.AssemblyInfo.cs
+C:\shani\יד\c# פרויקט\DotNet2026_4780_0029\DalFacade\obj\Debug\net8.0\DalFacade.csproj.CoreCompileInputs.cache
+C:\shani\יד\c# פרויקט\DotNet2026_4780_0029\DalFacade\obj\Debug\net8.0\DalFacade.dll
+C:\shani\יד\c# פרויקט\DotNet2026_4780_0029\DalFacade\obj\Debug\net8.0\refint\DalFacade.dll
+C:\shani\יד\c# פרויקט\DotNet2026_4780_0029\DalFacade\obj\Debug\net8.0\DalFacade.pdb
+C:\shani\יד\c# פרויקט\DotNet2026_4780_0029\DalFacade\obj\Debug\net8.0\ref\DalFacade.dll

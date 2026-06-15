@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "dgSpecHash": "PkXnhfD/C9g=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\USER\\Downloads\\jm_tl42plQ2PkWIdRb\\jm_upoegcxV7Uux8-U\\הפרוקיט כולל שלב 10\\הפרויקט שלנו\\גמור כולל 9\\פרויקט כולל שלב9\\DotNet2026_4780_0029\\Tools\\Tools.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1108",
+      "level": "Error",
+      "message": "Cycle detected. \r\n  Tools -> DalList -> Tools.",
+      "projectPath": "C:\\Users\\USER\\Downloads\\jm_tl42plQ2PkWIdRb\\jm_upoegcxV7Uux8-U\\הפרוקיט כולל שלב 10\\הפרויקט שלנו\\גמור כולל 9\\פרויקט כולל שלב9\\DotNet2026_4780_0029\\Tools\\Tools.csproj",
+      "filePath": "C:\\Users\\USER\\Downloads\\jm_tl42plQ2PkWIdRb\\jm_upoegcxV7Uux8-U\\הפרוקיט כולל שלב 10\\הפרויקט שלנו\\גמור כולל 9\\פרויקט כולל שלב9\\DotNet2026_4780_0029\\Tools\\Tools.csproj",
+      "libraryId": "Tools",
+      "targetGraphs": [
+        "net8.0-windows7.0"
+      ]
+    }
+  ]
+}

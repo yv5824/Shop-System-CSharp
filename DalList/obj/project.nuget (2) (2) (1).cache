@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "NcY9hQeJe4I=",
+  "success": true,
+  "projectFilePath": "C:\\shani\\יד\\c# פרויקט\\c# פרויקט\\הפרויקט שלנו\\גמור כולל 8\\פרויקט כולל שלב8\\DotNet2026_4780_0029\\DalList\\DalList.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\שני\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.36\\microsoft.windowsdesktop.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\שני\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.36\\microsoft.netcore.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\שני\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.36\\microsoft.aspnetcore.app.ref.6.0.36.nupkg.sha512"
+  ],
+  "logs": []
+}

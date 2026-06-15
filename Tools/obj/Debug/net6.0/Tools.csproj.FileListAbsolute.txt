@@ -1,0 +1,108 @@
+C:\Users\שני\Downloads\jm_bhOJq4XBq0WjYbA\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\Tools.deps.json
+C:\Users\שני\Downloads\jm_bhOJq4XBq0WjYbA\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\Tools.dll
+C:\Users\שני\Downloads\jm_bhOJq4XBq0WjYbA\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\Tools.pdb
+C:\Users\שני\Downloads\jm_bhOJq4XBq0WjYbA\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\שני\Downloads\jm_bhOJq4XBq0WjYbA\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.AssemblyInfoInputs.cache
+C:\Users\שני\Downloads\jm_bhOJq4XBq0WjYbA\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.AssemblyInfo.cs
+C:\Users\שני\Downloads\jm_bhOJq4XBq0WjYbA\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.csproj.CoreCompileInputs.cache
+C:\Users\שני\Downloads\jm_bhOJq4XBq0WjYbA\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.dll
+C:\Users\שני\Downloads\jm_bhOJq4XBq0WjYbA\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\refint\Tools.dll
+C:\Users\שני\Downloads\jm_bhOJq4XBq0WjYbA\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.pdb
+C:\Users\שני\Downloads\jm_bhOJq4XBq0WjYbA\הפרויקט אחרי הבדיקה של המורה+שינויים\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\ref\Tools.dll
+C:\Users\USER\Desktop\מסלול\מתקדם-C#\פרויקט כולל שלב7\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\Tools.deps.json
+C:\Users\USER\Desktop\מסלול\מתקדם-C#\פרויקט כולל שלב7\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\Tools.dll
+C:\Users\USER\Desktop\מסלול\מתקדם-C#\פרויקט כולל שלב7\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\Tools.pdb
+C:\Users\USER\Desktop\מסלול\מתקדם-C#\פרויקט כולל שלב7\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\מסלול\מתקדם-C#\פרויקט כולל שלב7\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\מסלול\מתקדם-C#\פרויקט כולל שלב7\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.AssemblyInfo.cs
+C:\Users\USER\Desktop\מסלול\מתקדם-C#\פרויקט כולל שלב7\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\מסלול\מתקדם-C#\פרויקט כולל שלב7\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.dll
+C:\Users\USER\Desktop\מסלול\מתקדם-C#\פרויקט כולל שלב7\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\refint\Tools.dll
+C:\Users\USER\Desktop\מסלול\מתקדם-C#\פרויקט כולל שלב7\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.pdb
+C:\Users\USER\Desktop\מסלול\מתקדם-C#\פרויקט כולל שלב7\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\ref\Tools.dll
+C:\Users\USER\Desktop\מסלול\מתקדם-C#\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\Tools.deps.json
+C:\Users\USER\Desktop\מסלול\מתקדם-C#\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\Tools.dll
+C:\Users\USER\Desktop\מסלול\מתקדם-C#\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\Tools.pdb
+C:\Users\USER\Desktop\מסלול\מתקדם-C#\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\מסלול\מתקדם-C#\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\מסלול\מתקדם-C#\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.AssemblyInfo.cs
+C:\Users\USER\Desktop\מסלול\מתקדם-C#\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\מסלול\מתקדם-C#\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.dll
+C:\Users\USER\Desktop\מסלול\מתקדם-C#\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\refint\Tools.dll
+C:\Users\USER\Desktop\מסלול\מתקדם-C#\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.pdb
+C:\Users\USER\Desktop\מסלול\מתקדם-C#\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\ref\Tools.dll
+F:\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\Tools.deps.json
+F:\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\Tools.dll
+F:\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\Tools.pdb
+F:\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.GeneratedMSBuildEditorConfig.editorconfig
+F:\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.AssemblyInfoInputs.cache
+F:\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.AssemblyInfo.cs
+F:\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.csproj.CoreCompileInputs.cache
+F:\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.dll
+F:\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\refint\Tools.dll
+F:\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.pdb
+F:\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\ref\Tools.dll
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\Tools.deps.json
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\Tools.dll
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\Tools.pdb
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.AssemblyInfoInputs.cache
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.AssemblyInfo.cs
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.csproj.CoreCompileInputs.cache
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.dll
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\refint\Tools.dll
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.pdb
+C:\Users\שני\Downloads\jm_gxKxvexjQkyw31H\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\ref\Tools.dll
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\Tools.deps.json
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\Tools.dll
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\Tools.pdb
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.GeneratedMSBuildEditorConfig.editorconfig
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.AssemblyInfoInputs.cache
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.AssemblyInfo.cs
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.csproj.CoreCompileInputs.cache
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.dll
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\refint\Tools.dll
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.pdb
+C:\shani\יד\c# פרויקט\c# פרויקט\הפרויקט שלנו\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\ref\Tools.dll
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\Tools.deps.json
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\Tools.dll
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\Tools.pdb
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.AssemblyInfoInputs.cache
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.AssemblyInfo.cs
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.csproj.CoreCompileInputs.cache
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.dll
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\refint\Tools.dll
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.pdb
+C:\Users\USER\Downloads\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\ref\Tools.dll
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\DO\Sale.cs
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\Tools.deps.json
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\Tools.dll
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\Tools.pdb
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\DalFacade.dll
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\DalFacade.pdb
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.csproj.AssemblyReference.cache
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.AssemblyInfoInputs.cache
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.AssemblyInfo.cs
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.csproj.CoreCompileInputs.cache
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.csproj.Up2Date
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.dll
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\refint\Tools.dll
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.pdb
+C:\Users\שני\Downloads\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\ref\Tools.dll
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\Tools.deps.json
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\Tools.dll
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\Tools.pdb
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\DalFacade.dll
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\bin\Debug\net6.0\DalFacade.pdb
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.csproj.AssemblyReference.cache
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.AssemblyInfoInputs.cache
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.AssemblyInfo.cs
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.csproj.CoreCompileInputs.cache
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.csproj.Up2Date
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.dll
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\refint\Tools.dll
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\Tools.pdb
+C:\Users\USER\Downloads\jm_tl42plQ2PkWIdRb\jm_upoegcxV7Uux8-U\הפרוקיט כולל שלב 10\הפרויקט שלנו\גמור כולל 9\פרויקט כולל שלב9\DotNet2026_4780_0029\Tools\obj\Debug\net6.0\ref\Tools.dll
